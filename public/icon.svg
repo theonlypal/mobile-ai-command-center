@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%" filterUnits="objectBoundingBox">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="url(#grad)" filter="url(#shadow)" />
+  <path d="M200 178c-16.568 0-30 13.432-30 30v96c0 16.568 13.432 30 30 30h16c16.568 0 30-13.432 30-30v-10h20v10c0 16.568 13.432 30 30 30h16c16.568 0 30-13.432 30-30v-96c0-16.568-13.432-30-30-30h-16c-16.568 0-30 13.432-30 30v10h-20v-10c0-16.568-13.432-30-30-30h-16Zm8 30c0-4.418 3.582-8 8-8h16c4.418 0 8 3.582 8 8v96c0 4.418-3.582 8-8 8h-16c-4.418 0-8-3.582-8-8v-96Zm96 0c0-4.418 3.582-8 8-8h16c4.418 0 8 3.582 8 8v96c0 4.418-3.582 8-8 8h-16c-4.418 0-8-3.582-8-8v-96Z" fill="#ecfeff" />
+  <text x="50%" y="70%" text-anchor="middle" fill="#ecfeff" font-size="82" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="700" letter-spacing="2">AI</text>
+</svg>
